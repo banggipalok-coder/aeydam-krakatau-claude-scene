@@ -1,0 +1,166 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+WrapStyle: 2
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Aeydam,Anton,64,&H00FFFFFF,&H0000FFFF,&H00000000,&H64000000,-1,0,0,0,100,100,0,0,1,7,2,2,60,60,400,1
+Style: Watermark,Anton,30,&H8CFFFFFF,&H8CFFFFFF,&HC8000000,&HFF000000,0,0,0,0,100,100,1,0,1,2,0,9,0,54,150,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 1,0:00:00.00,0:01:08.00,Watermark,,0,0,0,,@aeydmotion
+
+Dialogue: 0,0:00:00.00,0:00:00.61,Aeydam,,0,0,0,,{\c&H00FFFF&}Bayangkan{\c&HFFFFFF&} kamu mendengar
+Dialogue: 0,0:00:00.61,0:00:01.23,Aeydam,,0,0,0,,Bayangkan {\c&H00FFFF&}kamu{\c&HFFFFFF&} mendengar
+Dialogue: 0,0:00:01.23,0:00:02.15,Aeydam,,0,0,0,,Bayangkan kamu {\c&H00FFFF&}mendengar{\c&HFFFFFF&}
+Dialogue: 0,0:00:02.15,0:00:02.77,Aeydam,,0,0,0,,{\c&H00FFFF&}suara{\c&HFFFFFF&} meriam,
+Dialogue: 0,0:00:02.77,0:00:03.38,Aeydam,,0,0,0,,suara {\c&H00FFFF&}meriam,{\c&HFFFFFF&}
+Dialogue: 0,0:00:03.61,0:00:04.12,Aeydam,,0,0,0,,{\c&H00FFFF&}padahal{\c&HFFFFFF&} tidak ada
+Dialogue: 0,0:00:04.12,0:00:04.46,Aeydam,,0,0,0,,padahal {\c&H00FFFF&}tidak{\c&HFFFFFF&} ada
+Dialogue: 0,0:00:04.46,0:00:04.80,Aeydam,,0,0,0,,padahal tidak {\c&H00FFFF&}ada{\c&HFFFFFF&}
+Dialogue: 0,0:00:04.80,0:00:05.15,Aeydam,,0,0,0,,{\c&H00FFFF&}perang{\c&HFFFFFF&} dan tidak
+Dialogue: 0,0:00:05.15,0:00:05.32,Aeydam,,0,0,0,,perang {\c&H00FFFF&}dan{\c&HFFFFFF&} tidak
+Dialogue: 0,0:00:05.32,0:00:05.66,Aeydam,,0,0,0,,perang dan {\c&H00FFFF&}tidak{\c&HFFFFFF&}
+Dialogue: 0,0:00:05.66,0:00:06.00,Aeydam,,0,0,0,,{\c&H00FFFF&}ada{\c&HFFFFFF&} kapal.
+Dialogue: 0,0:00:06.00,0:00:06.34,Aeydam,,0,0,0,,ada {\c&H00FFFF&}kapal.{\c&HFFFFFF&}
+Dialogue: 0,0:00:06.87,0:00:07.22,Aeydam,,0,0,0,,{\c&H00FFFF&}Itu{\c&HFFFFFF&} yang terjadi
+Dialogue: 0,0:00:07.22,0:00:07.40,Aeydam,,0,0,0,,Itu {\c&H00FFFF&}yang{\c&HFFFFFF&} terjadi
+Dialogue: 0,0:00:07.40,0:00:07.93,Aeydam,,0,0,0,,Itu yang {\c&H00FFFF&}terjadi{\c&HFFFFFF&}
+Dialogue: 0,0:00:07.93,0:00:08.11,Aeydam,,0,0,0,,{\c&H00FFFF&}di{\c&HFFFFFF&} Pulau Rodrigues,
+Dialogue: 0,0:00:08.11,0:00:08.46,Aeydam,,0,0,0,,di {\c&H00FFFF&}Pulau{\c&HFFFFFF&} Rodrigues,
+Dialogue: 0,0:00:08.46,0:00:08.99,Aeydam,,0,0,0,,di Pulau {\c&H00FFFF&}Rodrigues,{\c&HFFFFFF&}
+Dialogue: 0,0:00:09.18,0:00:09.48,Aeydam,,0,0,0,,{\c&H00FFFF&}empat{\c&HFFFFFF&} ribu delapan
+Dialogue: 0,0:00:09.48,0:00:09.78,Aeydam,,0,0,0,,empat {\c&H00FFFF&}ribu{\c&HFFFFFF&} delapan
+Dialogue: 0,0:00:09.78,0:00:10.23,Aeydam,,0,0,0,,empat ribu {\c&H00FFFF&}delapan{\c&HFFFFFF&}
+Dialogue: 0,0:00:10.23,0:00:10.52,Aeydam,,0,0,0,,{\c&H00FFFF&}ratus{\c&HFFFFFF&} kilometer dari
+Dialogue: 0,0:00:10.52,0:00:11.12,Aeydam,,0,0,0,,ratus {\c&H00FFFF&}kilometer{\c&HFFFFFF&} dari
+Dialogue: 0,0:00:11.12,0:00:11.42,Aeydam,,0,0,0,,ratus kilometer {\c&H00FFFF&}dari{\c&HFFFFFF&}
+Dialogue: 0,0:00:11.42,0:00:12.02,Aeydam,,0,0,0,,{\c&H00FFFF&}Indonesia.{\c&HFFFFFF&}
+Dialogue: 0,0:00:12.43,0:00:12.84,Aeydam,,0,0,0,,{\c&H00FFFF&}Suara{\c&HFFFFFF&} itu datang
+Dialogue: 0,0:00:12.84,0:00:13.25,Aeydam,,0,0,0,,Suara {\c&H00FFFF&}itu{\c&HFFFFFF&} datang
+Dialogue: 0,0:00:13.25,0:00:13.66,Aeydam,,0,0,0,,Suara itu {\c&H00FFFF&}datang{\c&HFFFFFF&}
+Dialogue: 0,0:00:13.66,0:00:14.07,Aeydam,,0,0,0,,{\c&H00FFFF&}dari{\c&HFFFFFF&} Krakatau.
+Dialogue: 0,0:00:14.07,0:00:14.68,Aeydam,,0,0,0,,dari {\c&H00FFFF&}Krakatau.{\c&HFFFFFF&}
+Dialogue: 0,0:00:15.08,0:00:15.33,Aeydam,,0,0,0,,{\c&H00FFFF&}Pagi{\c&HFFFFFF&} dua puluh
+Dialogue: 0,0:00:15.33,0:00:15.45,Aeydam,,0,0,0,,Pagi {\c&H00FFFF&}dua{\c&HFFFFFF&} puluh
+Dialogue: 0,0:00:15.45,0:00:15.70,Aeydam,,0,0,0,,Pagi dua {\c&H00FFFF&}puluh{\c&HFFFFFF&}
+Dialogue: 0,0:00:15.70,0:00:15.95,Aeydam,,0,0,0,,{\c&H00FFFF&}tujuh{\c&HFFFFFF&} Agustus delapan
+Dialogue: 0,0:00:15.95,0:00:16.33,Aeydam,,0,0,0,,tujuh {\c&H00FFFF&}Agustus{\c&HFFFFFF&} delapan
+Dialogue: 0,0:00:16.33,0:00:16.70,Aeydam,,0,0,0,,tujuh Agustus {\c&H00FFFF&}delapan{\c&HFFFFFF&}
+Dialogue: 0,0:00:16.70,0:00:16.95,Aeydam,,0,0,0,,{\c&H00FFFF&}belas{\c&HFFFFFF&} delapan puluh
+Dialogue: 0,0:00:16.95,0:00:17.32,Aeydam,,0,0,0,,belas {\c&H00FFFF&}delapan{\c&HFFFFFF&} puluh
+Dialogue: 0,0:00:17.32,0:00:17.57,Aeydam,,0,0,0,,belas delapan {\c&H00FFFF&}puluh{\c&HFFFFFF&}
+Dialogue: 0,0:00:17.57,0:00:17.82,Aeydam,,0,0,0,,{\c&H00FFFF&}tiga,{\c&HFFFFFF&}
+Dialogue: 0,0:00:18.01,0:00:18.34,Aeydam,,0,0,0,,{\c&H00FFFF&}gunung{\c&HFFFFFF&} di Selat
+Dialogue: 0,0:00:18.34,0:00:18.50,Aeydam,,0,0,0,,gunung {\c&H00FFFF&}di{\c&HFFFFFF&} Selat
+Dialogue: 0,0:00:18.50,0:00:18.84,Aeydam,,0,0,0,,gunung di {\c&H00FFFF&}Selat{\c&HFFFFFF&}
+Dialogue: 0,0:00:18.84,0:00:19.17,Aeydam,,0,0,0,,{\c&H00FFFF&}Sunda{\c&HFFFFFF&} itu meledak
+Dialogue: 0,0:00:19.17,0:00:19.50,Aeydam,,0,0,0,,Sunda {\c&H00FFFF&}itu{\c&HFFFFFF&} meledak
+Dialogue: 0,0:00:19.50,0:00:20.00,Aeydam,,0,0,0,,Sunda itu {\c&H00FFFF&}meledak{\c&HFFFFFF&}
+Dialogue: 0,0:00:20.00,0:00:20.33,Aeydam,,0,0,0,,{\c&H00FFFF&}empat{\c&HFFFFFF&} kali.
+Dialogue: 0,0:00:20.33,0:00:20.66,Aeydam,,0,0,0,,empat {\c&H00FFFF&}kali.{\c&HFFFFFF&}
+Dialogue: 0,0:00:20.88,0:00:21.30,Aeydam,,0,0,0,,{\c&H00FFFF&}Ledakan{\c&HFFFFFF&} terbesarnya pukul
+Dialogue: 0,0:00:21.30,0:00:21.87,Aeydam,,0,0,0,,Ledakan {\c&H00FFFF&}terbesarnya{\c&HFFFFFF&} pukul
+Dialogue: 0,0:00:21.87,0:00:22.15,Aeydam,,0,0,0,,Ledakan terbesarnya {\c&H00FFFF&}pukul{\c&HFFFFFF&}
+Dialogue: 0,0:00:22.15,0:00:22.57,Aeydam,,0,0,0,,{\c&H00FFFF&}sepuluh{\c&HFFFFFF&} lewat dua,
+Dialogue: 0,0:00:22.57,0:00:22.86,Aeydam,,0,0,0,,sepuluh {\c&H00FFFF&}lewat{\c&HFFFFFF&} dua,
+Dialogue: 0,0:00:22.86,0:00:23.00,Aeydam,,0,0,0,,sepuluh lewat {\c&H00FFFF&}dua,{\c&HFFFFFF&}
+Dialogue: 0,0:00:23.19,0:00:23.54,Aeydam,,0,0,0,,{\c&H00FFFF&}suara{\c&HFFFFFF&} paling keras
+Dialogue: 0,0:00:23.54,0:00:23.88,Aeydam,,0,0,0,,suara {\c&H00FFFF&}paling{\c&HFFFFFF&} keras
+Dialogue: 0,0:00:23.88,0:00:24.22,Aeydam,,0,0,0,,suara paling {\c&H00FFFF&}keras{\c&HFFFFFF&}
+Dialogue: 0,0:00:24.22,0:00:24.40,Aeydam,,0,0,0,,{\c&H00FFFF&}yang{\c&HFFFFFF&} pernah tercatat
+Dialogue: 0,0:00:24.40,0:00:24.74,Aeydam,,0,0,0,,yang {\c&H00FFFF&}pernah{\c&HFFFFFF&} tercatat
+Dialogue: 0,0:00:24.74,0:00:25.26,Aeydam,,0,0,0,,yang pernah {\c&H00FFFF&}tercatat{\c&HFFFFFF&}
+Dialogue: 0,0:00:25.26,0:00:25.60,Aeydam,,0,0,0,,{\c&H00FFFF&}dalam{\c&HFFFFFF&} sejarah.
+Dialogue: 0,0:00:25.60,0:00:26.12,Aeydam,,0,0,0,,dalam {\c&H00FFFF&}sejarah.{\c&HFFFFFF&}
+Dialogue: 0,0:00:26.59,0:00:27.00,Aeydam,,0,0,0,,{\c&H00FFFF&}Gelombang{\c&HFFFFFF&} tekanannya mengelilingi
+Dialogue: 0,0:00:27.00,0:00:27.55,Aeydam,,0,0,0,,Gelombang {\c&H00FFFF&}tekanannya{\c&HFFFFFF&} mengelilingi
+Dialogue: 0,0:00:27.55,0:00:28.24,Aeydam,,0,0,0,,Gelombang tekanannya {\c&H00FFFF&}mengelilingi{\c&HFFFFFF&}
+Dialogue: 0,0:00:28.24,0:00:28.52,Aeydam,,0,0,0,,{\c&H00FFFF&}bumi{\c&HFFFFFF&} lebih dari
+Dialogue: 0,0:00:28.52,0:00:28.80,Aeydam,,0,0,0,,bumi {\c&H00FFFF&}lebih{\c&HFFFFFF&} dari
+Dialogue: 0,0:00:28.80,0:00:29.07,Aeydam,,0,0,0,,bumi lebih {\c&H00FFFF&}dari{\c&HFFFFFF&}
+Dialogue: 0,0:00:29.07,0:00:29.35,Aeydam,,0,0,0,,{\c&H00FFFF&}tiga{\c&HFFFFFF&} kali,
+Dialogue: 0,0:00:29.35,0:00:29.62,Aeydam,,0,0,0,,tiga {\c&H00FFFF&}kali,{\c&HFFFFFF&}
+Dialogue: 0,0:00:29.91,0:00:30.20,Aeydam,,0,0,0,,{\c&H00FFFF&}masih{\c&HFFFFFF&} terdeteksi lima
+Dialogue: 0,0:00:30.20,0:00:30.77,Aeydam,,0,0,0,,masih {\c&H00FFFF&}terdeteksi{\c&HFFFFFF&} lima
+Dialogue: 0,0:00:30.77,0:00:31.06,Aeydam,,0,0,0,,masih terdeteksi {\c&H00FFFF&}lima{\c&HFFFFFF&}
+Dialogue: 0,0:00:31.06,0:00:31.35,Aeydam,,0,0,0,,{\c&H00FFFF&}hari{\c&HFFFFFF&} kemudian.
+Dialogue: 0,0:00:31.35,0:00:31.78,Aeydam,,0,0,0,,hari {\c&H00FFFF&}kemudian.{\c&HFFFFFF&}
+Dialogue: 0,0:00:32.24,0:00:32.63,Aeydam,,0,0,0,,{\c&H00FFFF&}Lebih{\c&HFFFFFF&} dari dua
+Dialogue: 0,0:00:32.63,0:00:33.01,Aeydam,,0,0,0,,Lebih {\c&H00FFFF&}dari{\c&HFFFFFF&} dua
+Dialogue: 0,0:00:33.01,0:00:33.21,Aeydam,,0,0,0,,Lebih dari {\c&H00FFFF&}dua{\c&HFFFFFF&}
+Dialogue: 0,0:00:33.21,0:00:33.79,Aeydam,,0,0,0,,{\c&H00FFFF&}pertiga{\c&HFFFFFF&} pulau Krakatau
+Dialogue: 0,0:00:33.79,0:00:34.18,Aeydam,,0,0,0,,pertiga {\c&H00FFFF&}pulau{\c&HFFFFFF&} Krakatau
+Dialogue: 0,0:00:34.18,0:00:34.76,Aeydam,,0,0,0,,pertiga pulau {\c&H00FFFF&}Krakatau{\c&HFFFFFF&}
+Dialogue: 0,0:00:34.76,0:00:35.15,Aeydam,,0,0,0,,{\c&H00FFFF&}runtuh{\c&HFFFFFF&} dan hilang
+Dialogue: 0,0:00:35.15,0:00:35.34,Aeydam,,0,0,0,,runtuh {\c&H00FFFF&}dan{\c&HFFFFFF&} hilang
+Dialogue: 0,0:00:35.34,0:00:35.73,Aeydam,,0,0,0,,runtuh dan {\c&H00FFFF&}hilang{\c&HFFFFFF&}
+Dialogue: 0,0:00:35.73,0:00:35.92,Aeydam,,0,0,0,,{\c&H00FFFF&}ke{\c&HFFFFFF&} laut.
+Dialogue: 0,0:00:35.92,0:00:36.11,Aeydam,,0,0,0,,ke {\c&H00FFFF&}laut.{\c&HFFFFFF&}
+Dialogue: 0,0:00:36.76,0:00:37.28,Aeydam,,0,0,0,,{\c&H00FFFF&}Lalu{\c&HFFFFFF&} air membalas.
+Dialogue: 0,0:00:37.28,0:00:37.55,Aeydam,,0,0,0,,Lalu {\c&H00FFFF&}air{\c&HFFFFFF&} membalas.
+Dialogue: 0,0:00:37.55,0:00:38.34,Aeydam,,0,0,0,,Lalu air {\c&H00FFFF&}membalas.{\c&HFFFFFF&}
+Dialogue: 0,0:00:38.49,0:00:39.00,Aeydam,,0,0,0,,{\c&H00FFFF&}Tsunami{\c&HFFFFFF&} setinggi gedung
+Dialogue: 0,0:00:39.00,0:00:39.51,Aeydam,,0,0,0,,Tsunami {\c&H00FFFF&}setinggi{\c&HFFFFFF&} gedung
+Dialogue: 0,0:00:39.51,0:00:39.85,Aeydam,,0,0,0,,Tsunami setinggi {\c&H00FFFF&}gedung{\c&HFFFFFF&}
+Dialogue: 0,0:00:39.85,0:00:40.36,Aeydam,,0,0,0,,{\c&H00FFFF&}sepuluh{\c&HFFFFFF&} lantai menyapu
+Dialogue: 0,0:00:40.36,0:00:40.70,Aeydam,,0,0,0,,sepuluh {\c&H00FFFF&}lantai{\c&HFFFFFF&} menyapu
+Dialogue: 0,0:00:40.70,0:00:41.21,Aeydam,,0,0,0,,sepuluh lantai {\c&H00FFFF&}menyapu{\c&HFFFFFF&}
+Dialogue: 0,0:00:41.21,0:00:41.55,Aeydam,,0,0,0,,{\c&H00FFFF&}Anyer{\c&HFFFFFF&} dan Teluk
+Dialogue: 0,0:00:41.55,0:00:41.72,Aeydam,,0,0,0,,Anyer {\c&H00FFFF&}dan{\c&HFFFFFF&} Teluk
+Dialogue: 0,0:00:41.72,0:00:42.06,Aeydam,,0,0,0,,Anyer dan {\c&H00FFFF&}Teluk{\c&HFFFFFF&}
+Dialogue: 0,0:00:42.06,0:00:42.40,Aeydam,,0,0,0,,{\c&H00FFFF&}Betung.{\c&HFFFFFF&}
+Dialogue: 0,0:00:42.65,0:00:42.99,Aeydam,,0,0,0,,{\c&H00FFFF&}Kapal{\c&HFFFFFF&} uap terlempar
+Dialogue: 0,0:00:42.99,0:00:43.17,Aeydam,,0,0,0,,Kapal {\c&H00FFFF&}uap{\c&HFFFFFF&} terlempar
+Dialogue: 0,0:00:43.17,0:00:43.68,Aeydam,,0,0,0,,Kapal uap {\c&H00FFFF&}terlempar{\c&HFFFFFF&}
+Dialogue: 0,0:00:43.68,0:00:44.02,Aeydam,,0,0,0,,{\c&H00FFFF&}kiloan{\c&HFFFFFF&} meter ke
+Dialogue: 0,0:00:44.02,0:00:44.37,Aeydam,,0,0,0,,kiloan {\c&H00FFFF&}meter{\c&HFFFFFF&} ke
+Dialogue: 0,0:00:44.37,0:00:44.54,Aeydam,,0,0,0,,kiloan meter {\c&H00FFFF&}ke{\c&HFFFFFF&}
+Dialogue: 0,0:00:44.54,0:00:45.05,Aeydam,,0,0,0,,{\c&H00FFFF&}daratan.{\c&HFFFFFF&}
+Dialogue: 0,0:00:45.63,0:00:45.96,Aeydam,,0,0,0,,{\c&H00FFFF&}Tiga{\c&HFFFFFF&} puluh enam
+Dialogue: 0,0:00:45.96,0:00:46.29,Aeydam,,0,0,0,,Tiga {\c&H00FFFF&}puluh{\c&HFFFFFF&} enam
+Dialogue: 0,0:00:46.29,0:00:46.62,Aeydam,,0,0,0,,Tiga puluh {\c&H00FFFF&}enam{\c&HFFFFFF&}
+Dialogue: 0,0:00:46.62,0:00:46.95,Aeydam,,0,0,0,,{\c&H00FFFF&}ribu{\c&HFFFFFF&} orang tewas,
+Dialogue: 0,0:00:46.95,0:00:47.28,Aeydam,,0,0,0,,ribu {\c&H00FFFF&}orang{\c&HFFFFFF&} tewas,
+Dialogue: 0,0:00:47.28,0:00:47.61,Aeydam,,0,0,0,,ribu orang {\c&H00FFFF&}tewas,{\c&HFFFFFF&}
+Dialogue: 0,0:00:47.76,0:00:48.18,Aeydam,,0,0,0,,{\c&H00FFFF&}hampir{\c&HFFFFFF&} semuanya oleh
+Dialogue: 0,0:00:48.18,0:00:48.80,Aeydam,,0,0,0,,hampir {\c&H00FFFF&}semuanya{\c&HFFFFFF&} oleh
+Dialogue: 0,0:00:48.80,0:00:49.21,Aeydam,,0,0,0,,hampir semuanya {\c&H00FFFF&}oleh{\c&HFFFFFF&}
+Dialogue: 0,0:00:49.21,0:00:49.41,Aeydam,,0,0,0,,{\c&H00FFFF&}air,{\c&HFFFFFF&}
+Dialogue: 0,0:00:49.73,0:00:50.10,Aeydam,,0,0,0,,{\c&H00FFFF&}bukan{\c&HFFFFFF&} api.
+Dialogue: 0,0:00:50.10,0:00:50.48,Aeydam,,0,0,0,,bukan {\c&H00FFFF&}api.{\c&HFFFFFF&}
+Dialogue: 0,0:00:50.87,0:00:51.38,Aeydam,,0,0,0,,{\c&H00FFFF&}Selama{\c&HFFFFFF&} berbulan-bulan,
+Dialogue: 0,0:00:51.38,0:00:52.22,Aeydam,,0,0,0,,Selama {\c&H00FFFF&}berbulan-bulan,{\c&HFFFFFF&}
+Dialogue: 0,0:00:52.22,0:00:52.90,Aeydam,,0,0,0,,{\c&H00FFFF&}matahari{\c&HFFFFFF&} terbenam di
+Dialogue: 0,0:00:52.90,0:00:53.41,Aeydam,,0,0,0,,matahari {\c&H00FFFF&}terbenam{\c&HFFFFFF&} di
+Dialogue: 0,0:00:53.41,0:00:53.58,Aeydam,,0,0,0,,matahari terbenam {\c&H00FFFF&}di{\c&HFFFFFF&}
+Dialogue: 0,0:00:53.58,0:00:54.09,Aeydam,,0,0,0,,{\c&H00FFFF&}seluruh{\c&HFFFFFF&} dunia berwarna
+Dialogue: 0,0:00:54.09,0:00:54.43,Aeydam,,0,0,0,,seluruh {\c&H00FFFF&}dunia{\c&HFFFFFF&} berwarna
+Dialogue: 0,0:00:54.43,0:00:54.94,Aeydam,,0,0,0,,seluruh dunia {\c&H00FFFF&}berwarna{\c&HFFFFFF&}
+Dialogue: 0,0:00:54.94,0:00:55.28,Aeydam,,0,0,0,,{\c&H00FFFF&}merah{\c&HFFFFFF&} darah.
+Dialogue: 0,0:00:55.28,0:00:55.62,Aeydam,,0,0,0,,merah {\c&H00FFFF&}darah.{\c&HFFFFFF&}
+Dialogue: 0,0:00:56.15,0:00:56.39,Aeydam,,0,0,0,,{\c&H00FFFF&}Dan{\c&HFFFFFF&} yang paling
+Dialogue: 0,0:00:56.39,0:00:56.62,Aeydam,,0,0,0,,Dan {\c&H00FFFF&}yang{\c&HFFFFFF&} paling
+Dialogue: 0,0:00:56.62,0:00:57.10,Aeydam,,0,0,0,,Dan yang {\c&H00FFFF&}paling{\c&HFFFFFF&}
+Dialogue: 0,0:00:57.10,0:00:57.57,Aeydam,,0,0,0,,{\c&H00FFFF&}gila,{\c&HFFFFFF&}
+Dialogue: 0,0:00:57.84,0:00:58.42,Aeydam,,0,0,0,,{\c&H00FFFF&}dari{\c&HFFFFFF&} kuburan Krakatau
+Dialogue: 0,0:00:58.42,0:00:59.28,Aeydam,,0,0,0,,dari {\c&H00FFFF&}kuburan{\c&HFFFFFF&} Krakatau
+Dialogue: 0,0:00:59.28,0:01:00.15,Aeydam,,0,0,0,,dari kuburan {\c&H00FFFF&}Krakatau{\c&HFFFFFF&}
+Dialogue: 0,0:01:00.15,0:01:00.73,Aeydam,,0,0,0,,{\c&H00FFFF&}lahir{\c&HFFFFFF&} Anak Krakatau,
+Dialogue: 0,0:01:00.73,0:01:01.30,Aeydam,,0,0,0,,lahir {\c&H00FFFF&}Anak{\c&HFFFFFF&} Krakatau,
+Dialogue: 0,0:01:01.30,0:01:02.17,Aeydam,,0,0,0,,lahir Anak {\c&H00FFFF&}Krakatau,{\c&HFFFFFF&}
+Dialogue: 0,0:01:02.32,0:01:02.50,Aeydam,,0,0,0,,{\c&H00FFFF&}yang{\c&HFFFFFF&} sampai hari
+Dialogue: 0,0:01:02.50,0:01:02.85,Aeydam,,0,0,0,,yang {\c&H00FFFF&}sampai{\c&HFFFFFF&} hari
+Dialogue: 0,0:01:02.85,0:01:03.20,Aeydam,,0,0,0,,yang sampai {\c&H00FFFF&}hari{\c&HFFFFFF&}
+Dialogue: 0,0:01:03.20,0:01:03.55,Aeydam,,0,0,0,,{\c&H00FFFF&}ini{\c&HFFFFFF&} masih tumbuh
+Dialogue: 0,0:01:03.55,0:01:03.90,Aeydam,,0,0,0,,ini {\c&H00FFFF&}masih{\c&HFFFFFF&} tumbuh
+Dialogue: 0,0:01:03.90,0:01:04.25,Aeydam,,0,0,0,,ini masih {\c&H00FFFF&}tumbuh{\c&HFFFFFF&}
+Dialogue: 0,0:01:04.25,0:01:04.42,Aeydam,,0,0,0,,{\c&H00FFFF&}dan{\c&HFFFFFF&} meletus.
+Dialogue: 0,0:01:04.42,0:01:04.95,Aeydam,,0,0,0,,dan {\c&H00FFFF&}meletus.{\c&HFFFFFF&}
+Dialogue: 0,0:01:05.09,0:01:05.38,Aeydam,,0,0,0,,{\c&H00FFFF&}Jangan{\c&HFFFFFF&} lupa follow.
+Dialogue: 0,0:01:05.38,0:01:05.68,Aeydam,,0,0,0,,Jangan {\c&H00FFFF&}lupa{\c&HFFFFFF&} follow.
+Dialogue: 0,0:01:05.68,0:01:05.97,Aeydam,,0,0,0,,Jangan lupa {\c&H00FFFF&}follow.{\c&HFFFFFF&}

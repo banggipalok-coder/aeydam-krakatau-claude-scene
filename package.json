@@ -1,0 +1,1 @@
+{ "name": "krakatau-scene", "private": true, "type": "module", "scripts": { "periksa": "node periksa.mjs", "uji": "VW=540 node render.mjs uji 20,75,172,236,450,512,590,640,825,1235", "render": "node render.mjs frames 0-2039" }, "devDependencies": { "esbuild": "^0.25.0" }, "dependencies": { "playwright-core": "^1.50.0" } }
